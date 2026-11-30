@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Enquiry</title>
+    <!-- Basic and clean CSS styling -->
+    <style>
+        body {
+            background-color: #fdfbf7; /* Soft natural beige */
+            font-family: Arial, sans-serif;
+            color: #333333;
+            margin: 0;
+            padding: 10px;
+        }
+        h1, h2, h3 {
+            color: #2c5e3b; /* Mountain forest green */
+        }
+        nav a {
+            color: #2c5e3b;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 0 5px;
+        }
+        nav a:hover {
+            color: #d97706;
+            text-decoration: underline;
+        }
+        .content-card {
+            background-color: #ffffff;
+            border: 1px solid #d4edda;
+            border-radius: 8px;
+            padding: 20px;
+            max-width: 700px;
+            margin: 15px auto;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            text-align: left;
+        }
+        input[type="text"], input[type="tel"], input[type="email"], select, textarea {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: #2c5e3b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        input[type="submit"]:hover {
+            background-color: #1e3f28;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER & NAVIGATION -->
+    <div align="center">
+        <header>
+            <h1><font color="#555555">Travel Vistas</font></h1>
+        </header>
+        <hr size="2" color="green">
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="manali.html">Manali</a>
+        </nav>
+        <hr size="2" color="green">
+    </div>
+
+    <!-- FORM -->
+    <div align="center">
+        <h2>Tell Us If Manali Interests You</h2>
+        <hr size="1" width="5%" color="green">
+        <p><i>Fill in your trip details and we will contact you</i></p>
+
+        <div class="content-card">
+            <form onsubmit="alert('Thank you! We have got your trip details.'); return false;">
+
+                <p>Your Name:<br>
+                <input type="text" name="name" required></p>
+
+                <p>Phone Number:<br>
+                <input type="tel" name="phone" required></p>
+
+                <p>Email:<br>
+                <input type="email" name="email" required></p>
+
+                <p>How many days?<br>
+                <select name="days" required>
+                    <option value="">Select days</option>
+                    <option>1 Day</option>
+                    <option>2 Days</option>
+                    <option>3 Days</option>
+                    <option>4 Days</option>
+                    <option>5 Days</option>
+                    <option>6 Days</option>
+                    <option>7 Days</option>
+                    <option>8 Days or more</option>
+                </select></p>
+
+                <p>How many nights?<br>
+                <select name="nights" required>
+                    <option value="">Select nights</option>
+                    <option>0 Nights</option>
+                    <option>1 Night</option>
+                    <option>2 Nights</option>
+                    <option>3 Nights</option>
+                    <option>4 Nights</option>
+                    <option>5 Nights</option>
+                    <option>6 Nights</option>
+                    <option>7 Nights or more</option>
+                </select></p>
+
+                <p>Which places do you want to visit?<br>
+                <input type="checkbox" name="places" value="Solang Valley"> Solang Valley<br>
+                <input type="checkbox" name="places" value="Rohtang Pass"> Rohtang Pass<br>
+                <input type="checkbox" name="places" value="Hidimba Devi Temple"> Hidimba Devi Temple<br>
+                <input type="checkbox" name="places" value="Old Manali"> Old Manali<br>
+                <input type="checkbox" name="places" value="Lahaul and Spiti"> Lahaul and Spiti</p>
+
+                <p>Anything else you want to tell us?<br>
+                <textarea name="message" rows="4"></textarea></p>
+
+                <p align="center"><input type="submit" value="Send"></p>
+            </form>
+        </div>
+    </div>
+
+    <br><hr size="2" color="green">
+
+    <!-- FOOTER -->
+    <div align="center">
+        <p><b>TRAVEL VISTAS.</b><br>
+        Wishing you a wonderful journey to the Himalayas ✨</p>
+        <footer>© 2026 Travel Vistas. All rights reserved.</footer>
+        <br><br>
+    </div>
+
+</body>
+</html>
